@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.5",
-    "astro": "^7.4.12",
+    "astro": "^7.4.13",
     "goat-counter": "^0.2.0"
   },
   "devDependencies": {
