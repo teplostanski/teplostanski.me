@@ -211,10 +211,11 @@ const fallback = ' • • • • • • • • •';
 <style>
   .pacman-divider {
     --pacman-color: #c14e10;
-    --pacman-ghost-1: #c21300;
-    --pacman-ghost-2: #0000ee;
-    --pacman-ghost-3: #c26700;
-    --pacman-ghost-4: #c2008e;
+    --pacman-ghost-1: #b3001b ;
+    --pacman-ghost-2: #c2008e;
+    --pacman-ghost-3: #0000ee;
+    --pacman-ghost-4: #c26700;
+
     margin: 0;
     color: var(--text);
     font: inherit;
@@ -225,18 +226,18 @@ const fallback = ' • • • • • • • • •';
   :global(:root.dark) .pacman-divider {
     --pacman-color: #ffdf00;
     --pacman-ghost-1: #ff3b30;
-    --pacman-ghost-2: #38bdf8;
-    --pacman-ghost-3: #ffd700;
-    --pacman-ghost-4: #e879f9;
+    --pacman-ghost-2: #e879f9;
+    --pacman-ghost-3: #38bdf8;
+    --pacman-ghost-4: #ffa200;
   }
 
   @media (prefers-color-scheme: dark) {
     :global(:root:not(.light)) .pacman-divider {
       --pacman-color: #ffdf00;
       --pacman-ghost-1: #ff3b30;
-      --pacman-ghost-2: #38bdf8;
-      --pacman-ghost-3: #ffd700;
-      --pacman-ghost-4: #e879f9;
+      --pacman-ghost-2: #e879f9;
+      --pacman-ghost-3: #38bdf8;
+      --pacman-ghost-4: #ffa200;
     }
   }
 </style>

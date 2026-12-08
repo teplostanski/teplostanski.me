@@ -34,8 +34,8 @@ export const projectCategories: ProjectCategory[] = [
         name: 'wspie',
         source: 'https://github.com/teplostanski/wspie',
         description: {
-          en: 'A WebSocket client and server toolkit for Node.js.',
-          ru: 'Набор инструментов для создания WebSocket-клиентов и серверов на Node.js.',
+          en: 'A modern, user-friendly WebSocket client/server for the terminal.',
+          ru: 'Современный и удобный WebSocket-клиент и сервер для терминала.',
         },
         tags: ['TypeScript', 'Node.js', 'WebSocket'],
       },
@@ -43,8 +43,8 @@ export const projectCategories: ProjectCategory[] = [
         name: 'localbadge',
         source: 'https://github.com/teplostanski/localbadge',
         description: {
-          en: 'A CLI for generating project badges locally.',
-          ru: 'CLI для локальной генерации бейджей проекта.',
+          en: 'Dynamic badges in your repo. No external services.',
+          ru: 'Динамические бэйджи без сторонних сервисов',
         },
         tags: ['TypeScript', 'CLI', 'Node.js'],
       },
