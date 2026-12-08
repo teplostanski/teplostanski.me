@@ -16,14 +16,14 @@
     "check": "biome check ."
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.5",
-    "astro": "^7.4.12",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
     "goat-counter": "^0.2.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "^2.6.8",
-    "@teplostanski/biome-config": "^2.0.3",
+    "@biomejs/biome": "^2.6.10",
+    "@teplostanski/biome-config": "^2.1.0-beta",
     "typescript": "^7.0.2",
     "vite-plugin-readable-classnames": "^1.5.13"
   }
