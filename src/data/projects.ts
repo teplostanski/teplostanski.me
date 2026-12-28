@@ -43,8 +43,8 @@ export const projectCategories: ProjectCategory[] = [
         name: 'localbadge',
         source: 'https://github.com/teplostanski/localbadge',
         description: {
-          en: 'Dynamic badges in your repo. No external services.',
-          ru: 'Динамические бэйджи без сторонних сервисов',
+          en: 'Generate dynamic project badges locally from repository metadata, with no external services or network access.',
+          ru: 'Локально генерирует динамические бейджи проекта по метаданным репозитория, без внешних сервисов и сети.',
         },
         tags: ['TypeScript', 'CLI', 'Node.js'],
       },
