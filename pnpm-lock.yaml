@@ -25,8 +25,8 @@ importers:
         specifier: ^2.6.10
         version: 2.6.10
       '@teplostanski/biome-config':
-        specifier: ^2.1.0-beta
-        version: 2.1.0-beta(@biomejs/biome@2.6.10)
+        specifier: ^2.1.0
+        version: 2.1.0(@biomejs/biome@2.6.10)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -682,8 +682,8 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@teplostanski/biome-config@2.1.0-beta':
-    resolution: {integrity: sha512-3yTFpakU0kNIERaHa/YjEq+qsLvL8QKw8sVjgoDkAgf/bU3KoT40KL8ZRjNSllIq10XhO1u2mfP1gNszlEOKgQ==}
+  '@teplostanski/biome-config@2.1.0':
+    resolution: {integrity: sha512-IzshVmCvt/GpZu2W0xgyGLCQNbl3ZcXDwcvIaqrJCdQXLkMugipoL/bICc6BAczK4lFMy1EIP9HhNlJqocAB0g==}
     hasBin: true
     peerDependencies:
       '@biomejs/biome': ^2.6.6
@@ -2430,7 +2430,7 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@teplostanski/biome-config@2.1.0-beta(@biomejs/biome@2.6.10)':
+  '@teplostanski/biome-config@2.1.0(@biomejs/biome@2.6.10)':
     dependencies:
       '@biomejs/biome': 2.6.10
       '@clack/prompts': 1.9.0
