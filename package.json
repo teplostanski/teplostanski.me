@@ -16,7 +16,7 @@
     "check": "biome check ."
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.4.14",
     "goat-counter": "^0.2.0"
   },
